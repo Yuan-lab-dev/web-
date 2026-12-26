@@ -85,100 +85,112 @@
 
   const QUOTES = [
     {
-      en: "You are a brave little sheep today, too.",
       zh: "今天也是勇敢的小羊。",
+      en: "You are a brave little sheep today, too.",
       authorEn: "SZU Pulse · Little Sheep Club",
       authorZh: "SZU Pulse · 小羊加油站"
     },
     {
-      en: "It is okay to go slowly. You are not late; you are simply growing.",
-      zh: "慢一点也没关系，你没有迟到，只是在认真长大。",
+      zh: "慢一点，也是在认真长大。",
+      en: "Going slowly is still a serious way of growing.",
       authorEn: "SZU Pulse · Slow Growth Club",
       authorZh: "SZU Pulse · 慢慢长大俱乐部"
     },
     {
-      en: "You do not have to shine every second. Being a little night light is lovely too.",
-      zh: "你不需要每时每刻都闪闪发光，偶尔做一盏小夜灯也很好。",
+      zh: "今天只完成一点点，也已经很好。",
+      en: "Finishing just a little today is already enough.",
       authorEn: "SZU Pulse · Healing Notes",
       authorZh: "SZU Pulse · 荔园疗愈所"
     },
     {
-      en: "It is enough to finish just a little today. A little is still moving forward.",
-      zh: "允许自己今天只完成一点点，一点点也算在向前走。",
+      zh: "累了就靠岸一会儿，世界会等你。",
+      en: "Rest at the shore for a while. The world will wait for you.",
       authorEn: "SZU Pulse · Soft Landing",
       authorZh: "SZU Pulse · 温柔降落区"
     },
     {
-      en: "If you are tired, anchor for a while. The world will not leave you behind for one day of rest.",
-      zh: "累了就靠岸一会儿，世界不会因为你暂停一天就把你落下。",
+      zh: "你已经很棒，只是忘了夸夸自己。",
+      en: "You are already wonderful; you just forgot to tell yourself.",
       authorEn: "SZU Pulse · Rest Stop",
       authorZh: "SZU Pulse · 休息补给站"
     },
     {
-      en: "There is no rush to become a very capable adult. Take care of today's inner child first.",
-      zh: "不必急着成为很厉害的大人，先好好照顾今天的小朋友。",
+      zh: "坏情绪是在提醒你：该抱抱自己了。",
+      en: "A bad mood is only reminding you to hug yourself.",
       authorEn: "SZU Pulse · Inner Child Club",
       authorZh: "SZU Pulse · 小朋友守护站"
     },
     {
-      en: "You are already doing well. Sometimes you just forget to give yourself some credit.",
-      zh: "你已经很棒了，只是有时候忘记夸夸自己。",
+      zh: "不用比较，你有自己的花期。",
+      en: "There is no need to compare. You have your own season.",
       authorEn: "SZU Pulse · Self Praise Club",
       authorZh: "SZU Pulse · 夸夸自己俱乐部"
     },
     {
-      en: "Living today well is already a wonderful answer.",
-      zh: "把今天过好，就已经是很了不起的答案。",
+      zh: "把今天过好，就已经很了不起。",
+      en: "Living today well is already something remarkable.",
       authorEn: "SZU Pulse · Everyday Answers",
       authorZh: "SZU Pulse · 今日份答案"
     },
     {
-      en: "A bad mood is not a fault. It is only reminding you to give yourself a hug.",
-      zh: "坏情绪不是故障，它只是在提醒你：该抱抱自己了。",
-      authorEn: "SZU Pulse · Warm Hug Station",
-      authorZh: "SZU Pulse · 抱抱补给站"
+      zh: "千里之行，始于足下。",
+      en: "A journey of a thousand miles begins with one step.",
+      authorEn: "Laozi · Dao De Jing",
+      authorZh: "老子《道德经》"
     },
     {
-      en: "Every step counts, even if today you only made it from your bed to the window.",
-      zh: "你走的每一步都算数，哪怕今天只是从床上走到了窗边。",
-      authorEn: "SZU Pulse · Small Steps Club",
-      authorZh: "SZU Pulse · 小小一步俱乐部"
+      zh: "不积跬步，无以至千里。",
+      en: "Small steps build every thousand-mile journey.",
+      authorEn: "Xunzi · Encouraging Learning",
+      authorZh: "荀子《劝学》"
     },
     {
-      en: "Do not compare yourself with anyone else. You have your own season and your own little universe.",
-      zh: "不用和任何人比较，你有自己的花期和小小宇宙。",
-      authorEn: "SZU Pulse · Little Universe",
-      authorZh: "SZU Pulse · 小小宇宙"
+      zh: "纸上得来终觉浅，绝知此事要躬行。",
+      en: "What we learn from books becomes clear through practice.",
+      authorEn: "Lu You · Reading with My Son",
+      authorZh: "陆游《冬夜读书示子聿》"
     },
     {
-      en: "May you be held gently today, and remember to catch yourself with kindness too.",
-      zh: "愿你今天被温柔接住，也别忘了顺手接住自己。",
-      authorEn: "SZU Pulse · Gentle Landing",
-      authorZh: "SZU Pulse · 温柔接住你"
+      zh: "博观而约取，厚积而薄发。",
+      en: "Read widely, choose wisely, and let steady work ripen.",
+      authorEn: "Su Shi · On Farming and Learning",
+      authorZh: "苏轼《稼说送张琥》"
     },
     {
-      en: "Life may be a little wrinkled today. Smooth it out; tomorrow can still sparkle.",
-      zh: "生活偶尔皱巴巴的，抚平一下，明天依然可以亮晶晶。",
-      authorEn: "SZU Pulse · Sparkle Tomorrow",
-      authorZh: "SZU Pulse · 明天亮晶晶"
+      zh: "天行健，君子以自强不息。",
+      en: "Strive forward steadily, day after day.",
+      authorEn: "I Ching · Qian",
+      authorZh: "《周易·乾卦》"
     },
     {
-      en: "An unfinished plan is not scary. Being willing to start again is already brave.",
-      zh: "没有完成的计划不可怕，愿意重新开始就已经很勇敢。",
-      authorEn: "SZU Pulse · Start Again Club",
-      authorZh: "SZU Pulse · 重新开始俱乐部"
+      zh: "长风破浪会有时，直挂云帆济沧海。",
+      en: "One day the wind will rise and carry your sail across the sea.",
+      authorEn: "Li Bai · Hard Is the Road",
+      authorZh: "李白《行路难》"
     },
     {
-      en: "Please stand on your own side today and be your most faithful friend.",
-      zh: "今天也请站在自己这一边，做自己最坚定的好朋友。",
-      authorEn: "SZU Pulse · Be Your Own Friend",
-      authorZh: "SZU Pulse · 做自己的好朋友"
+      zh: "唯一的出路，就是穿过去。",
+      en: "The best way out is always through.",
+      authorEn: "Robert Frost · A Servant to Servants",
+      authorZh: "罗伯特·弗罗斯特《仆人的仆人》"
     },
     {
-      en: "The wind remembers the fragrance of every flower. The world will see your gentleness too.",
-      zh: "风会记得一朵花的香，你也会被世界温柔看见。",
-      authorEn: "SZU Pulse · Gentle Visibility",
-      authorZh: "SZU Pulse · 温柔被看见"
+      zh: "这一切都会过去。",
+      en: "This too shall pass.",
+      authorEn: "Persian Proverb",
+      authorZh: "波斯谚语"
+    },
+    {
+      zh: "你寻找的，也在寻找你。",
+      en: "What you seek is seeking you.",
+      authorEn: "Rumi",
+      authorZh: "鲁米"
+    },
+    {
+      zh: "善意再小，也不会被浪费。",
+      en: "No act of kindness is ever wasted.",
+      authorEn: "Aesop · Fables",
+      authorZh: "伊索《伊索寓言》"
     }
   ];
 
@@ -548,6 +560,19 @@
     });
   }
 
+  function getPersonalizedQuoteBaseIndex(userId, dateKey) {
+    const users =
+      window.SZUPulseAPI && typeof window.SZUPulseAPI.getAllUsers === "function"
+        ? window.SZUPulseAPI.getAllUsers().filter((user) => user.role !== "admin")
+        : [];
+    const rosterIndex = users.findIndex((user) => user.id === userId);
+    const personalOffset =
+      rosterIndex >= 0 ? (rosterIndex * 5) % QUOTES.length : hashSeed(userId) % QUOTES.length;
+    const parts = dateKey.split("-").map(Number);
+    const daySerial = Math.floor(Date.UTC(parts[0], parts[1] - 1, parts[2]) / 86400000);
+    return (daySerial + personalOffset) % QUOTES.length;
+  }
+
   function getStoredQuoteIndex(userId, dateKey, data) {
     const storedIndex =
       data && data.quotes && Number.isInteger(data.quotes[dateKey])
@@ -556,7 +581,7 @@
     if (storedIndex !== null && storedIndex >= 0 && storedIndex < QUOTES.length) {
       return storedIndex;
     }
-    return hashSeed(`${userId || "guest"}|quote|${dateKey}`) % QUOTES.length;
+    return getPersonalizedQuoteBaseIndex(userId || "guest", dateKey);
   }
 
   function getDailyQuoteRecord(userId, dateKey, data) {
@@ -573,9 +598,7 @@
     const lastUsedKey = previousDates[previousDates.length - 1];
     if (lastUsedKey) excluded.add(data.quotes[lastUsedKey]);
 
-    let index =
-      hashSeed(`${userId || "guest"}|checkin-quote|${dateKey}|${salt || Date.now()}`) %
-      QUOTES.length;
+    let index = (getPersonalizedQuoteBaseIndex(userId || "guest", dateKey) + 1) % QUOTES.length;
     while (excluded.has(index) && excluded.size < QUOTES.length) {
       index = (index + 1) % QUOTES.length;
     }
@@ -1566,6 +1589,31 @@
                     </div>
                   `
             }
+
+            <div class="checkin-oracle" aria-labelledby="checkinOracleTitle">
+              <div class="checkin-oracle-heading">
+                <span>✦ ${text("MYSTIC LITTLE TOOL", "玄学小工具")}</span>
+                <strong id="checkinOracleTitle">🪙 ${text("Yes / No Coin", "是否币")}</strong>
+              </div>
+              <div class="checkin-oracle-body">
+                <button
+                  type="button"
+                  class="checkin-oracle-coin"
+                  id="flipOracleCoin"
+                  aria-label="${text("Flip the Yes or No coin", "点击是否币，随机得到 YES 或 NO")}"
+                >
+                  <span class="checkin-oracle-coin-shine" aria-hidden="true"></span>
+                  <span class="checkin-oracle-coin-text" id="oracleCoinText">?</span>
+                </button>
+                <div class="checkin-oracle-copy">
+                  <strong>${text("Cannot decide? Give it a flip.", "遇事不决，就抛一下")}</strong>
+                  <p id="oracleMessage" aria-live="polite">
+                    ${text("Let today's little luck decide for you.", "交给今天的随机好运，硬币停下就是答案。")}
+                  </p>
+                  <span>${text("Tap the coin · For fun", "点击硬币 · 仅供娱乐")}</span>
+                </div>
+              </div>
+            </div>
           </section>
         </div>
 
@@ -1619,6 +1667,63 @@
       : null;
     if (moodScroller && selectedMoodButton) {
       moodScroller.scrollTop = Math.max(0, selectedMoodButton.offsetTop - 6);
+    }
+
+    const oracleCoin = container.querySelector("#flipOracleCoin");
+    if (oracleCoin) {
+      const oracleCoinText = oracleCoin.querySelector("#oracleCoinText");
+      const oracleMessage = container.querySelector("#oracleMessage");
+      const reducedMotion =
+        typeof window.matchMedia === "function" &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let oracleFlipping = false;
+
+      oracleCoin.addEventListener("click", () => {
+        if (oracleFlipping) return;
+        oracleFlipping = true;
+        oracleCoin.disabled = true;
+        oracleCoin.classList.remove("is-yes", "is-no");
+        oracleCoin.classList.add("is-flipping");
+        oracleCoinText.textContent = "?";
+        oracleMessage.textContent = text(
+          "The coin is spinning...",
+          "硬币正在旋转，答案马上揭晓……"
+        );
+
+        let randomBit = Math.floor(Math.random() * 2);
+        if (window.crypto && typeof window.crypto.getRandomValues === "function") {
+          const randomValue = new Uint32Array(1);
+          window.crypto.getRandomValues(randomValue);
+          randomBit = randomValue[0] % 2;
+        }
+        const answer = randomBit === 0 ? "YES" : "NO";
+
+        window.setTimeout(() => {
+          if (!oracleCoin.isConnected) return;
+          oracleCoin.classList.remove("is-flipping");
+          oracleCoin.classList.add(answer === "YES" ? "is-yes" : "is-no");
+          oracleCoinText.textContent = answer;
+          oracleMessage.textContent =
+            answer === "YES"
+              ? text(
+                  "YES · Give it a try. Be a brave little sheep today.",
+                  "YES · 那就去试试看，今天继续做勇敢的小羊。"
+                )
+              : text(
+                  "NO · Take a pause. Not deciding yet is also okay.",
+                  "NO · 先缓一缓，暂时不做决定也没关系。"
+                );
+          oracleCoin.disabled = false;
+          oracleCoin.setAttribute(
+            "aria-label",
+            text(
+              `The coin answered ${answer}. Tap to flip again.`,
+              `硬币结果是 ${answer}，点击可再抛一次。`
+            )
+          );
+          oracleFlipping = false;
+        }, reducedMotion ? 80 : 1150);
+      });
     }
 
     const checkinButton = container.querySelector("#doCheckinBtn");
