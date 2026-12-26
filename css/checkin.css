@@ -319,13 +319,6 @@
   font-weight: 700;
 }
 
-.checkin-card-hint {
-  margin: 12px 0 0;
-  color: var(--text-muted);
-  font-size: 0.74rem;
-  line-height: 1.5;
-}
-
 /* ---------- Calendar ---------- */
 .checkin-month-controls {
   display: flex;

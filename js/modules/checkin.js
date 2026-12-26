@@ -828,7 +828,6 @@
     const badges = buildBadges(data, streak);
     const leaderboard = getLeaderboard(api, me);
     const currentMoodValue = data.moods[today] || "";
-    const currentMood = getMoodDisplay(currentMoodValue);
     const currentMoodId =
       typeof currentMoodValue === "string" && MOOD_IDS.has(currentMoodValue)
         ? currentMoodValue
@@ -1542,21 +1541,6 @@
                 </button>
               </div>
             </form>
-
-            <p class="checkin-card-hint">
-              ${
-                currentMood
-                  ? currentMood.isCustom
-                    ? window.SZUUI.escapeHtml(
-                        text(
-                          `Today's custom status is saved: ${currentMood.icon} ${currentMood.en}`,
-                          `今日自定义状态已保存：${currentMood.icon} ${currentMood.zh}`
-                        )
-                      )
-                    : text("Today's mood is saved. You can change it anytime.", "今日心情已保存，可以随时重新选择。")
-                  : text("Choose one mood to record your campus day.", "选择一种心情，记录今天的校园状态。")
-              }
-            </p>
           </section>
 
           <section class="card card-pad checkin-card checkin-quote-card ${checkedToday ? "" : "is-locked"}" aria-labelledby="checkinQuoteTitle">
@@ -1573,7 +1557,6 @@
                       <span>“${window.SZUUI.escapeHtml(isChinese() ? quoteRecord.quote.zh : quoteRecord.quote.en)}”</span>
                       <cite>— ${window.SZUUI.escapeHtml(isChinese() ? quoteRecord.quote.authorZh : quoteRecord.quote.authorEn)}</cite>
                     </blockquote>
-                    <p class="checkin-card-hint">${text("Saved with today's check-in.", "已随今日签到保存，刷新后保持不变。")}</p>
                   `
                 : `
                     <div class="checkin-quote-locked">
