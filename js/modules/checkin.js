@@ -85,76 +85,100 @@
 
   const QUOTES = [
     {
-      en: "A journey of a thousand miles begins with a single step.",
-      zh: "千里之行，始于足下。",
-      authorEn: "Laozi · Dao De Jing",
-      authorZh: "老子《道德经》"
+      en: "You are a brave little sheep today, too.",
+      zh: "今天也是勇敢的小羊。",
+      authorEn: "SZU Pulse · Little Sheep Club",
+      authorZh: "SZU Pulse · 小羊加油站"
     },
     {
-      en: "A thousand-mile journey is built from small, steady steps.",
-      zh: "不积跬步，无以至千里。",
-      authorEn: "Xunzi · Encouraging Learning",
-      authorZh: "荀子《劝学》"
+      en: "It is okay to go slowly. You are not late; you are simply growing.",
+      zh: "慢一点也没关系，你没有迟到，只是在认真长大。",
+      authorEn: "SZU Pulse · Slow Growth Club",
+      authorZh: "SZU Pulse · 慢慢长大俱乐部"
     },
     {
-      en: "To love what you learn is better than only to know it.",
-      zh: "知之者不如好之者，好之者不如乐之者。",
-      authorEn: "Confucius · The Analects",
-      authorZh: "孔子《论语》"
+      en: "You do not have to shine every second. Being a little night light is lovely too.",
+      zh: "你不需要每时每刻都闪闪发光，偶尔做一盏小夜灯也很好。",
+      authorEn: "SZU Pulse · Healing Notes",
+      authorZh: "SZU Pulse · 荔园疗愈所"
     },
     {
-      en: "The road ahead is long; I will keep searching high and low.",
-      zh: "路漫漫其修远兮，吾将上下而求索。",
-      authorEn: "Qu Yuan · Li Sao",
-      authorZh: "屈原《离骚》"
+      en: "It is enough to finish just a little today. A little is still moving forward.",
+      zh: "允许自己今天只完成一点点，一点点也算在向前走。",
+      authorEn: "SZU Pulse · Soft Landing",
+      authorZh: "SZU Pulse · 温柔降落区"
     },
     {
-      en: "One day the wind will break the waves and raise my sail.",
-      zh: "长风破浪会有时，直挂云帆济沧海。",
-      authorEn: "Li Bai · Hard Is the Road",
-      authorZh: "李白《行路难》"
+      en: "If you are tired, anchor for a while. The world will not leave you behind for one day of rest.",
+      zh: "累了就靠岸一会儿，世界不会因为你暂停一天就把你落下。",
+      authorEn: "SZU Pulse · Rest Stop",
+      authorZh: "SZU Pulse · 休息补给站"
     },
     {
-      en: "What comes from books feels shallow until you put it into practice.",
-      zh: "纸上得来终觉浅，绝知此事要躬行。",
-      authorEn: "Lu You · Reading with My Son",
-      authorZh: "陆游《冬夜读书示子聿》"
+      en: "There is no rush to become a very capable adult. Take care of today's inner child first.",
+      zh: "不必急着成为很厉害的大人，先好好照顾今天的小朋友。",
+      authorEn: "SZU Pulse · Inner Child Club",
+      authorZh: "SZU Pulse · 小朋友守护站"
     },
     {
-      en: "Stay firm in hardship and never lower the ambition within you.",
-      zh: "穷且益坚，不坠青云之志。",
-      authorEn: "Wang Bo · Preface to Prince Teng's Pavilion",
-      authorZh: "王勃《滕王阁序》"
+      en: "You are already doing well. Sometimes you just forget to give yourself some credit.",
+      zh: "你已经很棒了，只是有时候忘记夸夸自己。",
+      authorEn: "SZU Pulse · Self Praise Club",
+      authorZh: "SZU Pulse · 夸夸自己俱乐部"
     },
     {
-      en: "As heaven moves with strength, a person should strive without ceasing.",
-      zh: "天行健，君子以自强不息。",
-      authorEn: "I Ching · Qian",
-      authorZh: "《周易·乾卦》"
+      en: "Living today well is already a wonderful answer.",
+      zh: "把今天过好，就已经是很了不起的答案。",
+      authorEn: "SZU Pulse · Everyday Answers",
+      authorZh: "SZU Pulse · 今日份答案"
     },
     {
-      en: "Read broadly, take the essence, and let steady work ripen.",
-      zh: "博观而约取，厚积而薄发。",
-      authorEn: "Su Shi · On Farming and Learning",
-      authorZh: "苏轼《稼说送张琥》"
+      en: "A bad mood is not a fault. It is only reminding you to give yourself a hug.",
+      zh: "坏情绪不是故障，它只是在提醒你：该抱抱自己了。",
+      authorEn: "SZU Pulse · Warm Hug Station",
+      authorZh: "SZU Pulse · 抱抱补给站"
     },
     {
-      en: "Progress does not need to be loud to be real.",
-      zh: "真正的进步，不必总是声势浩大。",
-      authorEn: "SZU Pulse · Campus Notes",
-      authorZh: "SZU Pulse · 荔园手记"
+      en: "Every step counts, even if today you only made it from your bed to the window.",
+      zh: "你走的每一步都算数，哪怕今天只是从床上走到了窗边。",
+      authorEn: "SZU Pulse · Small Steps Club",
+      authorZh: "SZU Pulse · 小小一步俱乐部"
     },
     {
-      en: "Your future self is built from the ordinary minutes you protect.",
-      zh: "未来的你，正由你认真守住的每一个普通分钟组成。",
-      authorEn: "SZU Pulse · Campus Notes",
-      authorZh: "SZU Pulse · 荔园手记"
+      en: "Do not compare yourself with anyone else. You have your own season and your own little universe.",
+      zh: "不用和任何人比较，你有自己的花期和小小宇宙。",
+      authorEn: "SZU Pulse · Little Universe",
+      authorZh: "SZU Pulse · 小小宇宙"
     },
     {
-      en: "Keep the streak alive, but keep your pace kind.",
-      zh: "延续打卡，也对自己的节奏温柔一点。",
-      authorEn: "SZU Pulse · Campus Notes",
-      authorZh: "SZU Pulse · 荔园手记"
+      en: "May you be held gently today, and remember to catch yourself with kindness too.",
+      zh: "愿你今天被温柔接住，也别忘了顺手接住自己。",
+      authorEn: "SZU Pulse · Gentle Landing",
+      authorZh: "SZU Pulse · 温柔接住你"
+    },
+    {
+      en: "Life may be a little wrinkled today. Smooth it out; tomorrow can still sparkle.",
+      zh: "生活偶尔皱巴巴的，抚平一下，明天依然可以亮晶晶。",
+      authorEn: "SZU Pulse · Sparkle Tomorrow",
+      authorZh: "SZU Pulse · 明天亮晶晶"
+    },
+    {
+      en: "An unfinished plan is not scary. Being willing to start again is already brave.",
+      zh: "没有完成的计划不可怕，愿意重新开始就已经很勇敢。",
+      authorEn: "SZU Pulse · Start Again Club",
+      authorZh: "SZU Pulse · 重新开始俱乐部"
+    },
+    {
+      en: "Please stand on your own side today and be your most faithful friend.",
+      zh: "今天也请站在自己这一边，做自己最坚定的好朋友。",
+      authorEn: "SZU Pulse · Be Your Own Friend",
+      authorZh: "SZU Pulse · 做自己的好朋友"
+    },
+    {
+      en: "The wind remembers the fragrance of every flower. The world will see your gentleness too.",
+      zh: "风会记得一朵花的香，你也会被世界温柔看见。",
+      authorEn: "SZU Pulse · Gentle Visibility",
+      authorZh: "SZU Pulse · 温柔被看见"
     }
   ];
 
@@ -573,12 +597,12 @@
     card.className = "checkin-quote-popup";
     card.innerHTML = `
       <button type="button" class="checkin-quote-popup-close" aria-label="${text("Close quote", "关闭摘抄")}">×</button>
-      <span class="checkin-quote-popup-eyebrow">${text("TODAY'S CHECK-IN QUOTE", "今日签到摘抄")}</span>
+      <span class="checkin-quote-popup-eyebrow">${text("TODAY'S HEALING NOTE", "今日签到疗愈签")}</span>
       <div class="checkin-quote-popup-mark" aria-hidden="true">❝</div>
-      <h3 id="checkinQuotePopupTitle">${text("A new line for today", "今天送你一句新的摘抄")}</h3>
+      <h3 id="checkinQuotePopupTitle">${text("A gentle note for you", "今天也送你一句温柔的话")}</h3>
       <blockquote>${window.SZUUI.escapeHtml(isChinese() ? record.quote.zh : record.quote.en)}</blockquote>
       <cite>— ${window.SZUUI.escapeHtml(isChinese() ? record.quote.authorZh : record.quote.authorEn)}</cite>
-      <button type="button" class="btn btn-primary btn-sm checkin-quote-popup-ok">${text("Keep going", "收下这句话")}</button>
+      <button type="button" class="btn btn-primary btn-sm checkin-quote-popup-ok">${text("Keep this kindness", "收下这份温柔")}</button>
     `;
     layer.appendChild(card);
     document.body.appendChild(layer);
@@ -1538,8 +1562,8 @@
           <section class="card card-pad checkin-card checkin-quote-card ${checkedToday ? "" : "is-locked"}" aria-labelledby="checkinQuoteTitle">
             <div class="checkin-section-heading">
               <div>
-                <span class="checkin-section-eyebrow">${text("DAILY NOTE", "每日语录")}</span>
-                <h3 id="checkinQuoteTitle">✨ ${text("One line for today", "今天送你一句话")}</h3>
+                <span class="checkin-section-eyebrow">${text("DAILY HEALING", "每日疗愈")}</span>
+                <h3 id="checkinQuoteTitle">✨ ${text("A gentle note for today", "今天也抱抱自己")}</h3>
               </div>
             </div>
             ${
