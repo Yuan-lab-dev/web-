@@ -1777,3 +1777,26 @@ img {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* ---------- QR Desktop Preview (?desktop=1) ---------- */
+html.force-desktop body {
+  min-width: 1380px;
+}
+
+html.force-desktop .app-shell {
+  max-width: 1320px;
+  grid-template-columns: 230px minmax(0, 1fr) 310px;
+  padding: 22px 20px 60px;
+}
+
+html.force-desktop .nav-rail {
+  display: flex !important;
+}
+
+html.force-desktop .right-rail {
+  display: block !important;
+}
+
+html.force-desktop .mobile-nav {
+  display: none !important;
+}

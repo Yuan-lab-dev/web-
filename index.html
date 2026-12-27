@@ -3,6 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    if (new URLSearchParams(window.location.search).has("desktop")) {
+      const viewport = document.querySelector('meta[name="viewport"]');
+      if (viewport) viewport.setAttribute("content", "width=1440");
+      document.documentElement.classList.add("force-desktop");
+    }
+  </script>
   <title>SZU Pulse — Shenzhen University Campus Social Platform</title>
   <meta name="description" content="A modern HTML5 + CSS3 + JS campus social community platform built for Shenzhen University." />
   <link rel="stylesheet" href="css/theme.css" />
